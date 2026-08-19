@@ -1,0 +1,4 @@
+interface:
+  display_name: "涉币公众号早报自动生成"
+  short_description: "从n8n读取公众号文章，按关键词筛选涉币犯罪/黑灰产内容，生成格式化早报"
+  default_prompt: "用户说生成早报，按技能流程从n8n读取数据并输出报告"

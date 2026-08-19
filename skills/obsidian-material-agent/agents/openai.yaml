@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Obsidian 素材库管理 Agent"
+  short_description: "自动采集公众号早报、图链早报、公司资料，按规范分类归档到 Obsidian 素材知识库"
+  default_prompt: "把最新的公众号早报和图链早报按统一规则录入 Obsidian 素材知识库"

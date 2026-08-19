@@ -1,0 +1,3 @@
+ display_name: 小图风格写作助手
+ short_description: 用区块链安全专家"小图"风格写作，自动从本地Obsidian素材库检索引用素材，输出符合小图风格指南的公众号文章/笔记/知识整理
+ default_prompt: 帮我写一篇关于区块链安全的文章，用小图的风格

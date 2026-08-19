@@ -1,0 +1,4 @@
+interface:
+  display_name: 区块链知识库同步
+  short_description: 监控 7 个区块链教育网站的新文章，与已整理的知识库去重，推荐新增内容归入对应板块
+  default_prompt: 检查这些区块链学习网站是否有新内容，并告诉我哪些需要补充到我的知识库
